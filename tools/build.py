@@ -6,7 +6,9 @@ Recipe format (YAML):
   servings: about 10            # optional
   time: 1 hr 15 min             # optional
   tags: [baking, bread]         # optional
-  photos: [banana-bread.jpg]    # optional, files in photos/
+  photos:                       # optional, files in photos/; first = main photo
+    - banana-bread.jpg
+    - {file: step1.jpg, caption: "Mash the bananas"}   # later ones = step-by-step
   source: {name: "@someone", url: "https://..."}   # optional
   before:                       # optional full-width rows above the table
     - Butter and flour a loaf pan
@@ -154,8 +156,9 @@ def main():
         try:
             r = yaml.safe_load(f.read_text()) or {}
             table = table_html(r, f.name)
-            pics = [photo(p, OUT / "photos", 1600) for p in r.get("photos") or []]
-            thumb = photo(r["photos"][0], OUT / "photos", 600) if r.get("photos") else None
+            plist = [p if isinstance(p, dict) else {"file": p} for p in r.get("photos") or []]
+            pics = [(photo(p["file"], OUT / "photos", 1600), str(p.get("caption") or "")) for p in plist]
+            thumb = photo(plist[0]["file"], OUT / "photos", 600) if plist else None
         except (RecipeError, yaml.YAMLError, KeyError) as ex:
             errors.append(f"{f.name}: {ex}")
             continue
@@ -166,13 +169,19 @@ def main():
         src_html = ""
         if src.get("url"):
             src_html = f'<p class="source">Adapted from <a href="{e(src["url"])}" rel="noopener">{e(src.get("name") or src["url"])}</a></p>'
-        gallery = "".join(f'<img src="../photos/{p}" alt="{e(r["title"])}" loading="lazy">' for p in pics)
+        hero = (f'<figure class="hero"><img src="../photos/{pics[0][0]}" alt="{e(pics[0][1] or r["title"])}">'
+                + (f'<figcaption>{e(pics[0][1])}</figcaption>' if pics[0][1] else '') + '</figure>') if pics else ''
+        steps_html = "".join(
+            f'<figure><img src="../photos/{f}" alt="{e(c or r["title"])}" loading="lazy">'
+            f'<figcaption><b>{i}.</b> {e(c)}</figcaption></figure>' for i, (f, c) in enumerate(pics[1:], 1))
+        gallery = f'<section class="steps"><h2>Step by step</h2><div class="gallery">{steps_html}</div></section>' if steps_html else ''
         tags = "".join(f'<span class="tag">{e(str(t))}</span>' for t in r.get("tags") or [])
         body = f"""<article>
 <h1>{e(r['title'])}</h1>
 <p class="meta">{e(meta)} {tags}</p>
-{f'<div class="gallery">{gallery}</div>' if gallery else ''}
+{hero}
 {table}
+{gallery}
 {f'<section class="notes"><h2>Notes</h2>{notes_html(r.get("notes"))}</section>' if r.get('notes') else ''}
 {src_html}
 </article>"""

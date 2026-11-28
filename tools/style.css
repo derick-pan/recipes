@@ -50,3 +50,10 @@ td.full { text-align: center; background: var(--head); }
   body { background: #fff; color: #000; }
   table.recipe, table.recipe td { border-color: #000; }
 }
+
+/* photos */
+figure { margin: 0; }
+.hero img { width: 100%; max-height: 520px; object-fit: cover; border-radius: 12px; display: block; }
+.hero figcaption, .gallery figcaption { color: var(--muted); font-size: .92rem; padding: .35rem .1rem 0; }
+.steps { margin-top: 1.5rem; }
+@media print { .hero, .steps { display: none; } }
