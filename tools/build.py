@@ -136,6 +136,11 @@ def photo(src_name, dest_dir, max_px):
     src = PHOTOS / src_name
     if not src.exists():
         raise RecipeError(f"photo not found: photos/{src_name}")
+    with Image.open(src) as im:  # originals are public in the repo: drop GPS location if present
+        exif = im.getexif()
+        if 34853 in exif:
+            del exif[34853]
+            im.save(src, exif=exif, quality=95)
     dest = dest_dir / (pathlib.Path(src_name).stem + f"-{max_px}.jpg")
     if not dest.exists() or dest.stat().st_mtime < src.stat().st_mtime:
         im = ImageOps.exif_transpose(Image.open(src)).convert("RGB")
