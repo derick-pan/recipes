@@ -1,0 +1,32 @@
+title: Snow Peas & Snap Peas with King Oyster Mushroom
+time: about 15 min
+tags: [vegetables, wok, side dish, quick]
+photos:
+  - {file: peas-mushroom-done.jpg, caption: "Done: bright green, crisp, with a light glossy sauce"}
+ingredients:
+  snow: 2 cups snow peas
+  snap: 2 cups sugar snap peas
+  mushroom: 1 king oyster mushroom
+  oil: 1 Tbsp oil
+  ginger: a thumb-sized piece of ginger, sliced
+  garlic: 3 cloves garlic, minced or cut in half
+  bouillon: 1 tsp chicken bouillon
+  salt: 1/2 tsp salt
+  slurry: 1 Tbsp cornstarch water
+  water: 1 Tbsp water, only if the wok looks dry
+steps:
+  - {id: trimmed, do: "snap off the ends; pull off the strings on both sides", with: [snow, snap]}
+  - {id: sliced, do: "halve lengthwise, then slice diagonally to pea size", with: [mushroom]}
+  - {id: hot, do: "heat wok on high; add oil, swirl to coat, pour off excess", with: [oil]}
+  - {id: aromatic, do: add, with: [hot, ginger, garlic]}
+  - {id: veg, do: "add; stir-fry (it will be loud)", with: [aromatic, sliced, trimmed]}
+  - {id: seasoned, do: "add; stir into a saucy coating", with: [veg, bouillon, salt, slurry, water]}
+  - {do: "turn off heat: only about 2½ min of cooking in total", with: [seasoned]}
+notes: |
+  The mushroom is cut to roughly the same shape and size as the peas so everything cooks evenly and looks good together.
+
+  Oil: you only want the wok coated with a little left over. If you poured in too much, tip the extra out.
+
+  The goal at the end is a light, saucy coating. If the wok looks dry after the cornstarch water, add the tablespoon of water.
+
+  Optional: soak 2 dried shiitake mushrooms in water and add them in. It makes the dish very fragrant.
