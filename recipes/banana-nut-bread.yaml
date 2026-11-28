@@ -1,0 +1,28 @@
+title: Banana Nut Bread
+servings: about 10
+time: 1 hr 15 min
+tags: [baking, bread]
+before:
+  - Butter and flour a loaf pan
+  - Preheat oven to 350°F (175°C)
+ingredients:
+  bananas: 2 large (250 g) ripe bananas
+  butter: 6 Tbs. (90 mL) butter
+  vanilla: 1 tsp. (5 mL) vanilla extract
+  eggs: 2 large eggs
+  flour: 1-1/3 cups (167 g) all-purpose flour
+  sugar: 2/3 cup (130 g) sugar
+  soda: 1/2 tsp. (2.3 g) baking soda
+  powder: 1/4 tsp. (1.2 g) baking powder
+  salt: 1/2 tsp. (3 g) salt
+  walnuts: 1/2 cup (70 g) chopped walnuts
+steps:
+  - {id: mashed, do: mash, with: [bananas]}
+  - {id: melted, do: melt, with: [butter]}
+  - {id: beaten, do: lightly beat, with: [eggs]}
+  - {id: wet, do: mash until smooth, with: [mashed, melted, vanilla, beaten]}
+  - {id: dry, do: whisk, with: [flour, sugar, soda, powder, salt]}
+  - {id: batter, do: fold, with: [wet, dry, walnuts]}
+  - {id: baked, do: "bake 350°F (175°C) 55 min.", with: [batter]}
+  - {id: rested, do: cool 10 min. in pan, with: [baked]}
+  - {do: cool on wire rack, with: [rested]}

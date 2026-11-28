@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Derick&#x27;s Recipes</title><meta name="description" content="My recipes">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<header class="site"><a href="index.html">Derick&#x27;s Recipes</a></header>
+<main><h1>Derick&#x27;s Recipes</h1>
+<input id="q" type="search" placeholder="Search recipes…" autocomplete="off">
+<div class="cards"><a class="card" href="banana-nut-bread/" data-s="banana nut bread baking bread"><div class="noimg">B</div><span class="t">Banana Nut Bread</span><span class="m">Serves about 10 · 1 hr 15 min</span></a></div>
+<script>
+document.getElementById('q').addEventListener('input', ev => {
+  const q = ev.target.value.toLowerCase().trim();
+  document.querySelectorAll('.card').forEach(c => c.style.display = c.dataset.s.includes(q) ? '' : 'none');
+});
+</script></main>
+</body></html>
