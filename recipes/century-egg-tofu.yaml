@@ -2,20 +2,24 @@ title: Century Egg Tofu (Pi Dan Tofu)
 time: about 10 min, no cooking
 tags: [tofu, eggs, cold dish, no-cook, quick]
 photos:
-  - {file: pidan-tofu-done.jpg, caption: "Ready to eat: tofu and century egg under pork floss, green onion and soy paste"}
-  - {file: pidan-tofu-soy-paste.jpg, caption: "The soy paste used: Kimlan (金蘭油膏). It's thick and sweet, not regular soy sauce"}
+  - {file: pidan-tofu-done.jpg, caption: "Ready to eat: tofu and century egg with pork floss, green onion, and soy paste on top."}
+  - {file: pidan-tofu-soy-paste.jpg, caption: "The soy paste in this recipe is Kimlan (金蘭油膏). It is thick and sweet. Do not use regular soy sauce."}
 ingredients:
   tofu: 1 container tofu
-  eggs: 3 – 4 century eggs
-  floss: a happy amount of pork floss
-  scallion: 3 stalks green onion, thinly sliced
-  soypaste: soy paste (a heavy drizzle)
+  eggs: 3 to 4 century eggs
+  floss: pork floss, as much as you like
+  scallion: 3 stalks green onion, sliced thin
+  soypaste: soy paste, a heavy drizzle
   garlic: 3 cloves garlic, minced
   sesame: sesame oil (optional)
 steps:
-  - {id: drained, do: "drain; set in a dish", with: [tofu]}
-  - {id: sliced, do: "peel; slice lengthwise into many pieces", with: [eggs]}
-  - {id: arranged, do: arrange eggs on the tofu, with: [drained, sliced]}
-  - {id: topped, do: sprinkle over, with: [arranged, floss, scallion]}
-  - {id: sauced, do: drizzle heavily over everything, with: [topped, soypaste]}
-  - {do: "scatter garlic on top; drizzle sesame oil if using", with: [sauced, garlic, sesame]}
+  - {id: drained, do: "Drain. Put in a dish.", with: [tofu]}
+  - {id: sliced, do: "Peel. Cut lengthwise into many pieces.", with: [eggs]}
+  - {id: arranged, do: Put the egg pieces on the tofu., with: [drained, sliced]}
+  - {id: topped, do: Sprinkle over the top., with: [arranged, floss, scallion]}
+  - {id: sauced, do: Drizzle a large amount over all of it., with: [topped, soypaste]}
+  - {do: "Sprinkle the garlic on top. Add sesame oil if you want.", with: [sauced, garlic, sesame]}
+notes: |
+  A century egg (pi dan) is a preserved egg. The white is a dark brown jelly, and the yolk is soft and creamy. Asian grocery stores sell them.
+
+  Pork floss is dried, shredded pork. It is light and fluffy.

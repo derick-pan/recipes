@@ -2,36 +2,38 @@ title: Napa Cabbage with Dried Shrimp
 time: about 25 min, plus soaking
 tags: [vegetables, wok, side dish]
 photos:
-  - {file: napa-shrimp-done.jpg, caption: "Done: tender stems, silky leaves, lightly thickened broth"}
-  - {file: napa-shrimp-1-stacked.jpg, caption: "Soaked and peeled. Stack about 3 leaves at a time and cut 1 inch apart"}
-  - {file: napa-shrimp-2-stems.jpg, caption: "Keep the hard stem pieces in their own bowl: they go in first"}
+  - {file: napa-shrimp-done.jpg, caption: "The finished dish: soft stems, silky leaves, and a lightly thickened broth."}
+  - {file: napa-shrimp-1-stacked.jpg, caption: "The leaves after soaking and separating. Stack 3 leaves and cut every 1 inch."}
+  - {file: napa-shrimp-2-stems.jpg, caption: "Keep the hard stem pieces in their own pot. They go into the wok first because they need more time to cook."}
 before:
-  - "Soak the whole Napa cabbage in water, then peel the leaves apart"
-  - "Stack 3 leaves at a time and cut 1 inch apart. Keep the hard stem pieces separate from the leafy pieces"
+  - Soak the whole Napa cabbage in water to clean it. Then separate the leaves.
+  - Stack 3 leaves. Cut across the stack every 1 inch. Put the hard stem pieces in one bowl and the soft leafy pieces in a different bowl.
 ingredients:
   shrimp: 1/3 cup dried shrimp
   hotwater: about 1 cup hot water
   cornstarch: 1 Tbsp cornstarch
   oil: oil
   garlic: 3 cloves garlic
-  stems: hard stem pieces from 1 head Napa cabbage
+  stems: hard stem pieces from 1 head of Napa cabbage
   bouillon: 1 rounded tsp chicken bouillon
   hondashi: hondashi, to taste
   leaves: leafy pieces from the same cabbage
   salt: 1 rounded tsp salt, plus more to taste
 steps:
-  - {id: soaked, do: soak, with: [shrimp, hotwater]}
-  - {id: slurry, do: "stir into the shrimp soaking water once the shrimp are out", with: [cornstarch]}
-  - {id: garlicky, do: "crush, slice", with: [garlic]}
-  - {id: base, do: "heat wok on low; add oil, then garlic", with: [oil, garlicky]}
-  - {id: shrimpin, do: "lift shrimp from the water into the wok; turn heat to high", with: [base, soaked]}
-  - {id: stemsin, do: "add; stir-fry about 7 min until stems are mostly cooked", with: [shrimpin, stems, bouillon, hondashi]}
-  - {id: leavesin, do: "add; cover briefly to steam, then stir", with: [stemsin, leaves]}
-  - {id: sauced, do: "add salt, then the slurry; stir, taste, add salt as needed", with: [leavesin, salt, slurry]}
-  - {do: "turn off heat about 8 min after adding leaves; residual heat finishes it", with: [sauced]}
+  - {id: soaked, do: Soak to soften the shrimp., with: [shrimp, hotwater]}
+  - {id: slurry, do: Stir into the shrimp water after you remove the shrimp., with: [cornstarch]}
+  - {id: garlicky, do: Crush. Then slice., with: [garlic]}
+  - {id: base, do: "Heat the wok on low. Add the oil. Add the garlic.", with: [oil, garlicky]}
+  - {id: shrimpin, do: "Move the shrimp from the water into the wok. Keep the water. Set the heat to high.", with: [base, soaked]}
+  - {id: stemsin, do: "Add. Stir-fry for about 7 min, until the stems are almost cooked.", with: [shrimpin, stems, bouillon, hondashi]}
+  - {id: leavesin, do: "Add. Cover for a short time to steam. Stir.", with: [stemsin, leaves]}
+  - {id: sauced, do: "Add the salt. Add the cornstarch water. Stir. Taste, and add more salt if needed.", with: [leavesin, salt, slurry]}
+  - {do: "Set the burner to OFF about 8 min after the leaves go in. The heat in the wok finishes the cooking.", with: [sauced]}
 notes: |
-  Timing from the cook: stems went in at 1:27, leaves at 1:34, heat off at 1:42. So about 7 minutes for the stems alone and 8 more once the leaves are in.
+  Times from the cook: the stems went in at 1:27, the leaves at 1:34, and the heat went off at 1:42. That is about 7 min for the stems, then 8 more min after the leaves go in.
 
-  Don't keep the lid on too long: the cabbage releases a lot of water. If it's still too watery at the end, stir in a little thick cornstarch slurry (cornstarch with just a splash of water).
+  Do not keep the lid on for too long. The cabbage releases a lot of water.
 
-  Turn the heat off a little before it looks done. The residual heat finishes cooking it.
+  If the dish is too watery at the end, stir in a thick cornstarch slurry (cornstarch mixed with a small amount of water).
+
+  Hondashi is a Japanese soup-stock powder made from dried fish. Dried shrimp are small, salted, dried shrimp. Asian grocery stores sell both.

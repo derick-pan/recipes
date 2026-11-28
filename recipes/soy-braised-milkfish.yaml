@@ -2,39 +2,41 @@ title: Soy-Braised Milkfish
 time: about 20 min
 tags: [fish, wok, main dish]
 photos:
-  - {file: milkfish-done.jpg, caption: "Done: simmered in the soy-garlic sauce"}
-  - {file: milkfish-1-aromatics.jpg, caption: "Aromatics: whole garlic cloves, ginger slices, chilis, 2-inch green onion pieces"}
-  - {file: milkfish-2-coated.jpg, caption: "Fish cut in half (head and tail) so it fits the wok, coated all over in cornstarch"}
-  - {file: milkfish-3-coated-tail.jpg, caption: "Coat the cut ends and inside too"}
-  - {file: milkfish-4-frying.jpg, caption: "Fry each piece in the oil, about 1½ min per side"}
-  - {file: milkfish-5-frying-closeup.jpg, caption: "Only the skin is frying here; you just want golden-brown color"}
-  - {file: milkfish-6-water.jpg, caption: "Aromatics fried 30 sec, 3 cups of water in, fish back in the wok"}
+  - {file: milkfish-done.jpg, caption: "The finished fish in the soy-garlic sauce."}
+  - {file: milkfish-1-aromatics.jpg, caption: "The aromatics: whole garlic cloves, ginger slices, chilis, and 2-inch pieces of green onion."}
+  - {file: milkfish-2-coated.jpg, caption: "The fish is cut in half (head half and tail half) to fit the wok. Cornstarch covers all of it."}
+  - {file: milkfish-3-coated-tail.jpg, caption: "Put cornstarch on the cut ends and the inside too."}
+  - {file: milkfish-4-frying.jpg, caption: "Fry each half in the oil for about 1½ min on each side."}
+  - {file: milkfish-5-frying-closeup.jpg, caption: "Only the skin fries at this step. The goal is a golden-brown color."}
+  - {file: milkfish-6-water.jpg, caption: "The aromatics fried for 30 sec. Then the 3 cups of water and the fish went into the wok."}
 ingredients:
-  fish: 1 big milkfish, cleaned, cut in half to fit the wok
-  cornstarch: cornstarch, enough to coat
+  fish: 1 large milkfish, cleaned, cut in half to fit the wok
+  cornstarch: cornstarch, enough to cover the fish
   oil: 1 cup oil
-  scallion: 7 stalks green onion, cut in 2-inch pieces
-  garlic: 10 cloves garlic, peeled, whole
+  scallion: 7 stalks green onion, cut into 2-inch pieces
+  garlic: 10 cloves garlic, peeled and whole
   ginger: 4 slices ginger
   chilis: 7 chilis
   water: 3 cups water
   sugar: 1/8 cup (2 Tbsp) sugar
   soy: 1/4 cup soy sauce
   bouillon: 1 rounded tsp chicken bouillon
-  pepper: 1/2 – 1 Tbsp white pepper
-  vinegar: about 2 tsp vinegar (2 capfuls)
+  pepper: 1/2 to 1 Tbsp white pepper
+  vinegar: about 2 tsp vinegar (2 bottle capfuls)
 steps:
-  - {id: coated, do: coat entire fish, with: [fish, cornstarch]}
-  - {id: fried, do: "heat oil in wok; fry fish 1½ min per side until skin is golden; set fish aside", with: [coated, oil]}
-  - {id: aromatics, do: "add to oil, fry 30 sec", with: [fried, scallion, garlic, ginger, chilis]}
-  - {id: boiling, do: "add water, return fish; bring to a boil over medium heat", with: [aromatics, water]}
-  - {id: seasoned, do: "add; sprinkle pepper over the whole fish", with: [boiling, sugar, soy, bouillon, pepper, vinegar]}
-  - {id: first, do: "cover wok, cook 5 min", with: [seasoned]}
-  - {id: flipped, do: flip fish, with: [first]}
-  - {do: "cook 3 min more, then turn off heat", with: [flipped]}
+  - {id: coated, do: Cover all of the fish with cornstarch., with: [fish, cornstarch]}
+  - {id: fried, do: "Heat the oil in the wok. Fry each side for 1½ min, until the skin is golden. Put the fish on a plate.", with: [coated, oil]}
+  - {id: aromatics, do: "Fry in the same oil for 30 sec.", with: [fried, scallion, garlic, ginger, chilis]}
+  - {id: boiling, do: "Add the water. Put the fish back in the wok. Bring to a boil on medium heat.", with: [aromatics, water]}
+  - {id: seasoned, do: "Add. Sprinkle the pepper over all of the fish.", with: [boiling, sugar, soy, bouillon, pepper, vinegar]}
+  - {id: first, do: "Cover the wok. Cook for 5 min.", with: [seasoned]}
+  - {id: flipped, do: Turn the fish over., with: [first]}
+  - {do: "Cook for 3 more min. Set the burner to OFF.", with: [flipped]}
 notes: |
-  The fry is only for color: you're crisping and browning the cornstarch-coated skin, not cooking the fish through. It finishes cooking in the sauce.
+  The fry is for color only. It makes the skin and the cornstarch coating golden brown. It does not cook the fish through. The fish cooks fully in the sauce.
 
-  Keep the heat at medium once the liquid is in; it should stay at a steady boil while covered.
+  After you add the water, keep the heat at medium. The liquid must boil the whole time the wok is covered.
 
-  White pepper: about half a tablespoon, up to a full tablespoon if you like it peppery.
+  White pepper: use about 1/2 Tbsp. Use up to 1 Tbsp for a stronger pepper taste.
+
+  Milkfish has many small bones. Eat it carefully, and tell guests.
