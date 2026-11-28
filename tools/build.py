@@ -43,6 +43,10 @@ def build_tree(r, name):
     nodes = {k: {"kind": "ing", "text": str(v)} for k, v in ings.items()}
     used = set()
     for i, s in enumerate(steps):
+        extra = set(s) - {"id", "do", "with"}
+        if extra:
+            raise RecipeError(f"{name}: step '{s.get('do')}' has unexpected keys {sorted(map(str, extra))} "
+                              "(put quotes around text that contains commas)")
         sid = s.get("id") or f"_step{i}"
         if sid in nodes:
             raise RecipeError(f"{name}: id '{sid}' used twice")
