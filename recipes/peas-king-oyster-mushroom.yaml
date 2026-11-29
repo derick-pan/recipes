@@ -22,6 +22,16 @@ steps:
   - {id: veg, do: "Add. Stir-fry. The wok gets loud. This is normal.", with: [aromatic, sliced, trimmed]}
   - {id: seasoned, do: "Add. Stir until a light sauce coats the vegetables.", with: [veg, bouillon, salt, slurry, water]}
   - {do: "Set the burner to OFF. The total cooking time is only about 2½ min.", with: [seasoned]}
+walkthrough:
+  - {text: "Get 2 cups of snow peas and 2 cups of sugar snap peas. Remove both ends of each pod. Remove the tough string on each side."}
+  - {text: "Cut 1 king oyster mushroom in half lengthwise. Then cut it diagonally into pieces the size of the peas."}
+  - {text: "Slice a piece of ginger about the size of your thumb. Mince 3 cloves of garlic, or cut them in half."}
+  - {text: "Heat the wok on high. Add 1 Tbsp of oil and tilt the wok to coat it. If there is too much oil, pour the extra into a bowl."}
+  - {text: "Add the ginger and garlic."}
+  - {text: "Add the mushroom and the peas. Stir-fry. The wok gets loud. This is normal."}
+  - {text: "Add 1 tsp of chicken bouillon and 1/2 tsp of salt. Add 1 Tbsp of cornstarch water. Stir."}
+  - {text: "If the wok is dry, add 1 Tbsp of water. The goal is a light sauce on the vegetables."}
+  - {photo: peas-mushroom-done.jpg, text: "Set the burner to OFF. The total cooking time is only about 2½ min."}
 notes: |
   Cut the mushroom to the same shape and size as the peas. Then all of the pieces cook evenly and look good together.
 

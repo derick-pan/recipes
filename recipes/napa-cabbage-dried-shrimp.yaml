@@ -3,8 +3,6 @@ time: about 25 min, plus soaking
 tags: [vegetables, wok, side dish]
 photos:
   - {file: napa-shrimp-done.jpg, caption: "The finished dish: soft stems, silky leaves, and a lightly thickened broth."}
-  - {file: napa-shrimp-1-stacked.jpg, caption: "The leaves after soaking and separating. Stack 3 leaves and cut every 1 inch."}
-  - {file: napa-shrimp-2-stems.jpg, caption: "Keep the hard stem pieces in their own pot. They go into the wok first because they need more time to cook."}
 before:
   - Soak the whole Napa cabbage in water to clean it. Then separate the leaves.
   - Stack 3 leaves. Cut across the stack every 1 inch. Put the hard stem pieces in one bowl and the soft leafy pieces in a different bowl.
@@ -29,6 +27,18 @@ steps:
   - {id: leavesin, do: "Add. Cover for a short time to steam. Stir.", with: [stemsin, leaves]}
   - {id: sauced, do: "Add the salt. Add the cornstarch water. Stir. Taste, and add more salt if needed.", with: [leavesin, salt, slurry]}
   - {do: "Set the burner to OFF about 8 min after the leaves go in. The heat in the wok finishes the cooking.", with: [sauced]}
+walkthrough:
+  - {text: "Soak 1 whole head of Napa cabbage in water to clean it. In a different bowl, soak 1/3 cup of dried shrimp in about 1 cup of hot water to soften them."}
+  - {photo: napa-shrimp-1-stacked.jpg, text: "Separate the cabbage leaves. Stack 3 leaves. Cut across the stack every 1 inch. Do this for all of the leaves."}
+  - {photo: napa-shrimp-2-stems.jpg, text: "Put the hard stem pieces in one bowl and the soft leafy pieces in a different bowl. The stems go into the wok first because they need more time to cook."}
+  - {text: "Crush 3 cloves of garlic. Then slice them."}
+  - {text: "Heat the wok on low. Add the oil. Add the garlic."}
+  - {text: "Move the shrimp from the water into the wok. Keep the shrimp water for later. Set the heat to high."}
+  - {text: "Add the hard stem pieces. Stir. Add 1 rounded tsp of chicken bouillon and hondashi to taste. Stir-fry for about 7 min, until the stems are almost cooked."}
+  - {text: "While the stems cook, stir 1 Tbsp of cornstarch into the shrimp water (about 1 cup)."}
+  - {text: "Add the leafy pieces. Cover for a short time to steam. Stir. Do not keep the lid on for too long, because the cabbage releases a lot of water."}
+  - {text: "Add 1 rounded tsp of salt. Add the cornstarch water. Stir. Taste, and add more salt if needed. If the dish is still too watery, stir in a thick cornstarch slurry (cornstarch with a small amount of water)."}
+  - {photo: napa-shrimp-done.jpg, text: "About 8 min after the leaves go in, set the burner to OFF. The heat in the wok finishes the cooking."}
 notes: |
   Times from the cook: the stems went in at 1:27, the leaves at 1:34, and the heat went off at 1:42. That is about 7 min for the stems, then 8 more min after the leaves go in.
 

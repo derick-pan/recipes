@@ -3,12 +3,6 @@ time: about 20 min
 tags: [fish, wok, main dish]
 photos:
   - {file: milkfish-done.jpg, caption: "The finished fish in the soy-garlic sauce."}
-  - {file: milkfish-1-aromatics.jpg, caption: "The aromatics: whole garlic cloves, ginger slices, chilis, and 2-inch pieces of green onion."}
-  - {file: milkfish-2-coated.jpg, caption: "The fish is cut in half (head half and tail half) to fit the wok. Cornstarch covers all of it."}
-  - {file: milkfish-3-coated-tail.jpg, caption: "Put cornstarch on the cut ends and the inside too."}
-  - {file: milkfish-4-frying.jpg, caption: "Fry each half in the oil for about 1½ min on each side."}
-  - {file: milkfish-5-frying-closeup.jpg, caption: "Only the skin fries at this step. The goal is a golden-brown color."}
-  - {file: milkfish-6-water.jpg, caption: "The aromatics fried for 30 sec. Then the 3 cups of water and the fish went into the wok."}
 ingredients:
   fish: 1 large milkfish, cleaned, cut in half to fit the wok
   cornstarch: cornstarch, enough to cover the fish
@@ -32,6 +26,18 @@ steps:
   - {id: first, do: "Cover the wok. Cook for 5 min.", with: [seasoned]}
   - {id: flipped, do: Turn the fish over., with: [first]}
   - {do: "Cook for 3 more min. Set the burner to OFF.", with: [flipped]}
+walkthrough:
+  - {photo: milkfish-1-aromatics.jpg, text: "Prepare the aromatics. Cut 7 stalks of green onion into 2-inch pieces. Peel 10 cloves of garlic and keep them whole. Cut 4 slices of ginger. Have 7 chilis ready."}
+  - {photo: milkfish-2-coated.jpg, text: "Clean 1 large milkfish. Cut it in half (head half and tail half) so that it fits in the wok. Cover all of the fish with cornstarch."}
+  - {photo: milkfish-3-coated-tail.jpg, text: "Put cornstarch on the cut ends and on the inside too."}
+  - {photo: milkfish-4-frying.jpg, text: "Heat 1 cup of oil in the wok. Put in the fish. Fry each side for 1½ min."}
+  - {photo: milkfish-5-frying-closeup.jpg, text: "Only the skin fries at this step. The goal is a golden-brown color, not cooked fish. When the skin is golden, put the fish on a plate."}
+  - {text: "Put the green onion, garlic, ginger, and chilis into the same oil. Fry for 30 sec."}
+  - {photo: milkfish-6-water.jpg, text: "Add 3 cups of water. Put the fish back in the wok. Bring to a boil on medium heat."}
+  - {text: "Add 1/8 cup (2 Tbsp) of sugar and 1/4 cup of soy sauce. Add 1 rounded tsp of chicken bouillon and about 2 tsp of vinegar (2 bottle capfuls). Sprinkle 1/2 to 1 Tbsp of white pepper over all of the fish."}
+  - {text: "Cover the wok. Cook for 5 min on medium heat. The liquid must boil the whole time."}
+  - {text: "Turn the fish over. Cook for 3 more min."}
+  - {photo: milkfish-done.jpg, text: "Set the burner to OFF. Serve the fish with the sauce."}
 notes: |
   The fry is for color only. It makes the skin and the cornstarch coating golden brown. It does not cook the fish through. The fish cooks fully in the sauce.
 

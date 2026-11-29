@@ -18,6 +18,8 @@ Recipe format (YAML):
     - {id: mashed, do: mash, with: [bananas]}
     - {do: cool on wire rack, with: [mashed]}
   after: [Serve warm]           # optional full-width rows below the table
+  walkthrough:                  # optional numbered steps, each readable on its own (with amounts)
+    - {text: "Mash 2 ripe bananas.", photo: step1.jpg}   # photo optional
   notes: |                      # optional free text (blank line = new paragraph)
     ...
 """
@@ -168,6 +170,11 @@ def main():
             plist = [p if isinstance(p, dict) else {"file": p} for p in r.get("photos") or []]
             pics = [(photo(p["file"], OUT / "photos", 1600), str(p.get("caption") or "")) for p in plist]
             thumb = photo(plist[0]["file"], OUT / "photos", 600) if plist else None
+            walk = []
+            for w in r.get("walkthrough") or []:
+                if not isinstance(w, dict) or not w.get("text"):
+                    raise RecipeError(f"{f.name}: each walkthrough item needs 'text'")
+                walk.append((str(w["text"]), photo(w["photo"], OUT / "photos", 1200) if w.get("photo") else None))
         except (RecipeError, yaml.YAMLError, KeyError) as ex:
             errors.append(f"{f.name}: {ex}")
             continue
@@ -183,7 +190,13 @@ def main():
         steps_html = "".join(
             f'<figure><img src="../photos/{f}" alt="{e(c or r["title"])}" loading="lazy">'
             f'<figcaption><b>{i}.</b> {e(c)}</figcaption></figure>' for i, (f, c) in enumerate(pics[1:], 1))
-        gallery = f'<section class="steps"><h2>Step by step</h2><div class="gallery">{steps_html}</div></section>' if steps_html else ''
+        gallery = f'<section class="steps"><h2>Photos</h2><div class="gallery">{steps_html}</div></section>' if steps_html else ''
+        if walk:
+            items = "".join(
+                f'<li class="{"has-photo" if p else ""}"><p>{e(t)}</p>'
+                + (f'<a href="../photos/{p}"><img src="../photos/{p}" alt="Step {i}" loading="lazy"></a>' if p else '') + '</li>'
+                for i, (t, p) in enumerate(walk, 1))
+            gallery = f'<section class="steps"><h2>Step by step</h2><ol class="walk">{items}</ol></section>' + gallery
         tags = "".join(f'<span class="tag">{e(str(t))}</span>' for t in r.get("tags") or [])
         body = f"""<article>
 <h1>{e(r['title'])}</h1>

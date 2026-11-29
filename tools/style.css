@@ -56,4 +56,19 @@ figure { margin: 0; }
 .hero img { width: 100%; max-height: 520px; object-fit: cover; border-radius: 12px; display: block; }
 .hero figcaption, .gallery figcaption { color: var(--muted); font-size: .92rem; padding: .35rem .1rem 0; }
 .steps { margin-top: 1.5rem; }
-@media print { .hero, .steps { display: none; } }
+@media print { .hero { display: none; } }
+
+/* step-by-step walkthrough */
+ol.walk { list-style: none; counter-reset: step; padding: 0; margin: 0; }
+ol.walk li { counter-increment: step; position: relative; padding: .9rem 0 .9rem 2.8rem;
+             border-bottom: 1px solid color-mix(in srgb, var(--line) 30%, transparent); }
+ol.walk li::before { content: counter(step); position: absolute; left: 0; top: .85rem; width: 2rem; height: 2rem;
+                     border-radius: 50%; background: var(--accent); color: var(--bg); font-weight: 700;
+                     display: grid; place-items: center; }
+ol.walk p { margin: .2rem 0 .6rem; font-size: 1.05rem; }
+ol.walk img { width: 100%; max-width: 520px; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 10px; display: block; }
+@media (min-width: 800px) {
+  ol.walk li.has-photo { display: grid; grid-template-columns: 1fr 300px; gap: 1.2rem; align-items: start; }
+  ol.walk li.has-photo p { margin-top: .3rem; }
+}
+@media print { ol.walk img { display: none; } .steps { display: block; } }

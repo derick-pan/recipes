@@ -3,7 +3,6 @@ time: about 10 min, no cooking
 tags: [tofu, eggs, cold dish, no-cook, quick]
 photos:
   - {file: pidan-tofu-done.jpg, caption: "Ready to eat: tofu and century egg with pork floss, green onion, and soy paste on top."}
-  - {file: pidan-tofu-soy-paste.jpg, caption: "The soy paste in this recipe is Kimlan (金蘭油膏). It is thick and sweet. Do not use regular soy sauce."}
 ingredients:
   tofu: 1 container tofu
   eggs: 3 to 4 century eggs
@@ -19,6 +18,12 @@ steps:
   - {id: topped, do: Sprinkle over the top., with: [arranged, floss, scallion]}
   - {id: sauced, do: Drizzle a large amount over all of it., with: [topped, soypaste]}
   - {do: "Sprinkle the garlic on top. Add sesame oil if you want.", with: [sauced, garlic, sesame]}
+walkthrough:
+  - {text: "Drain 1 container of tofu. Put it in a dish."}
+  - {text: "Peel 3 to 4 century eggs. Cut them lengthwise into many pieces. Put the egg pieces on the tofu."}
+  - {text: "Sprinkle pork floss over the top, as much as you like. Then sprinkle 3 stalks of thinly sliced green onion on top."}
+  - {photo: pidan-tofu-soy-paste.jpg, text: "Drizzle a large amount of soy paste over all of it. Use a thick, sweet soy paste such as Kimlan (金蘭油膏). Do not use regular soy sauce."}
+  - {photo: pidan-tofu-done.jpg, text: "Sprinkle 3 cloves of minced garlic on top. Add sesame oil if you want. Serve."}
 notes: |
   A century egg (pi dan) is a preserved egg. The white is a dark brown jelly, and the yolk is soft and creamy. Asian grocery stores sell them.
 
