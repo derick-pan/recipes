@@ -1,0 +1,59 @@
+title: Chinese Velvet Chicken Breast
+time: about 30 min
+tags: [chicken, Chinese, main dish]
+source: {name: "@victor.wokmanyama on Instagram", url: "https://www.instagram.com/victor.wokmanyama/"}
+photos:
+  - {file: velvet-chicken-done.jpg, caption: "Very tender, thin chicken in a garlic, capsicum, and soy sauce. Photo: @victor.wokmanyama, used with permission."}
+ingredients:
+  chicken: 2 chicken breasts* (about 1 lb), sliced thin
+  cornstarch: 1/2 cup cornstarch
+  soda: 1/2 tsp baking soda
+  greencap: 2 Tbsp* green capsicum, chopped fine
+  redcap: 2 Tbsp* red capsicum, chopped fine
+  garlic: 3 cloves* garlic, minced
+  onion1: 2 stalks* spring onion, chopped
+  oil: 3 Tbsp* oil
+  sugar: 1 tsp* sugar
+  soy: 2 Tbsp* soy sauce
+  oyster: 1 Tbsp* oyster sauce
+  salt: 1/4 tsp* sea salt
+  sesame: 1 tsp* sesame seeds
+  chilioil: 1 tsp* chili oil (optional)
+  water: a pot of water
+  peppercorns: 1 tsp* Sichuan peppercorns
+  onion2: 1 stalk* spring onion
+  ginger: 3 slices* ginger
+  wine: 1 Tbsp* cooking wine
+  rice: steamed rice
+steps:
+  - {id: coatmix, do: Mix., with: [cornstarch, soda]}
+  - {id: coated, do: Coat each piece well., with: [chicken, coatmix]}
+  - {id: pounded, do: "Cover with plastic wrap. Pound with a rolling pin until paper-thin and slightly see-through.", with: [coated]}
+  - {id: hotoil, do: Heat until very hot., with: [oil]}
+  - {id: sizzled, do: "Put in a heatproof bowl. Carefully pour the hot oil over.", with: [greencap, redcap, garlic, onion1, hotoil]}
+  - {id: sauce, do: Add. Mix., with: [sizzled, sugar, soy, oyster, salt, sesame, chilioil]}
+  - {id: poach, do: Bring to a boil., with: [water, peppercorns, onion2, ginger, wine]}
+  - {id: cooked, do: "Cook the chicken in small batches for about 1 min, until it is all white with no pink.", with: [poach, pounded]}
+  - {do: "Move the chicken straight into the sauce. Toss well. Serve with the rice.", with: [cooked, sauce, rice]}
+walkthrough:
+  - {text: "Slice 2 chicken breasts* (about 1 lb) thin."}
+  - {text: "Mix 1/2 cup of cornstarch with 1/2 tsp of baking soda. Coat each piece of chicken well."}
+  - {text: "Cover the chicken with plastic wrap. Pound it with a rolling pin until it is paper-thin and slightly see-through."}
+  - {text: "Put 2 Tbsp* of finely chopped green capsicum and 2 Tbsp* of finely chopped red capsicum in a heatproof bowl. Add 3 cloves* of minced garlic and 2 stalks* of chopped spring onion."}
+  - {text: "Heat 3 Tbsp* of oil until it is very hot. Carefully pour it over the bowl. It sizzles."}
+  - {text: "Add 1 tsp* of sugar, 2 Tbsp* of soy sauce, 1 Tbsp* of oyster sauce, and 1/4 tsp* of sea salt. Add 1 tsp* of sesame seeds and, if you want, 1 tsp* of chili oil. Mix. This is the sauce."}
+  - {text: "Fill a pot with water. Add 1 tsp* of Sichuan peppercorns, 1 stalk* of spring onion, 3 slices* of ginger, and 1 Tbsp* of cooking wine. Bring to a boil."}
+  - {text: "Cook the chicken in small batches for about 1 min per batch, until it is all white with no pink."}
+  - {photo: velvet-chicken-done.jpg, text: "Move each batch of chicken straight from the pot into the sauce. Toss well. Serve with steamed rice."}
+notes: |
+  * Suggested starting amount. The original recipe gives amounts only for the cornstarch and baking soda. Adjust the rest to taste.
+
+  The baking soda and cornstarch coating makes the chicken very tender. This method is called velveting.
+
+  Capsicum is the Australian and British name for bell pepper. Cooking wine is usually Shaoxing wine, a Chinese rice wine.
+
+  Sichuan peppercorns give a light, tingly numbness. Asian grocery stores sell them.
+
+  Be careful with the hot oil. Pour it slowly, and keep your face away from the bowl.
+
+  Photo: @victor.wokmanyama, used with permission.
