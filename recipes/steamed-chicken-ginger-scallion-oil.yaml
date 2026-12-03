@@ -1,0 +1,50 @@
+title: Steamed Chicken with Ginger Scallion Oil
+time: about 40 min
+tags: [chicken, steamed, main dish]
+before:
+  - "Set up a steamer. Put a steamer rack and 4 cups of water in a large pan. Put a large, flat bowl on the rack. Put a small bowl upside down in the center of the flat bowl. Bring the water to a boil."
+ingredients:
+  chicken: 5 bone-in chicken thighs
+  ginger: 6 slices ginger
+  scallion: 3 green onions, cut into 2 to 3 inch pieces
+  oil: 3 Tbsp neutral oil
+  mginger: 3 Tbsp minced ginger
+  cscallion: 4 Tbsp chopped green onion
+  chili: red pepper flakes or gochugaru, to taste
+  salt: a pinch of salt
+  soy: 2 Tbsp soy sauce
+  oyster: 2 Tbsp oyster sauce
+  bouillon: 1/2 Tbsp chicken bouillon
+  sugar: 1/2 tsp sugar
+  sesame: a drizzle of sesame oil
+  salt2: salt, to taste
+  rice: steamed white rice
+steps:
+  - {id: steamed, do: "Put the chicken in the flat bowl, around the small bowl. Put the ginger and green onion on top. Cover. Steam on medium-high heat for 25 min, or until the inside of the chicken is 165°F.", with: [chicken, ginger, scallion]}
+  - {id: shredded, do: "Shred the meat and remove the bones. Discard the ginger and green onion. Keep the broth from the bowl.", with: [steamed]}
+  - {id: gingeroil, do: "Heat the oil in a small pot on low. Add the ginger. Stir and cook for about 2 min.", with: [oil, mginger]}
+  - {id: scallionoil, do: "Add. Cook for 2 more min, until fragrant. Do not let it burn.", with: [gingeroil, cscallion]}
+  - {id: seasonedoil, do: "Add. Stir. Set the burner to OFF. Pour into a mixing bowl.", with: [scallionoil, chili, salt]}
+  - {id: sauce, do: Add. Mix well., with: [seasonedoil, soy, oyster, bouillon, sugar, sesame]}
+  - {id: combined, do: "Pour the broth into the sauce. Taste, and add salt if needed. Add the chicken. Mix until it is coated.", with: [sauce, shredded, salt2]}
+  - {do: Serve with the rice., with: [combined, rice]}
+walkthrough:
+  - {text: "Put a steamer rack and 4 cups of water in a large pan. Put a large, flat bowl on the rack. Put a small bowl upside down in the center of the flat bowl."}
+  - {text: "Bring the water to a boil. Put 5 bone-in chicken thighs in the flat bowl, around the small bowl. Put 6 slices of ginger and 3 green onions (cut into 2 to 3 inch pieces) on top."}
+  - {text: "Cover the pan. Steam on medium-high heat for 25 min, or until the inside of the chicken is 165°F."}
+  - {text: "While the chicken steams, make the ginger scallion oil. Mince 3 Tbsp of ginger. Chop 4 Tbsp of green onion."}
+  - {text: "Put 3 Tbsp of neutral oil in a small pot. Heat it on low. Add the minced ginger. Stir and cook for about 2 min."}
+  - {text: "Add the chopped green onion. Cook for 2 more min, until fragrant. Do not let it burn."}
+  - {text: "Add a pinch of salt and red pepper flakes (or gochugaru) to taste. Stir. Set the burner to OFF."}
+  - {text: "Pour the oil into a mixing bowl. Add 2 Tbsp of soy sauce and 2 Tbsp of oyster sauce. Add 1/2 Tbsp of chicken bouillon, 1/2 tsp of sugar, and a drizzle of sesame oil. Mix well."}
+  - {text: "When the chicken is cooked, remove it from the pan. Shred the meat and remove the bones. Discard the steamed ginger and green onion."}
+  - {text: "Pour the broth from the flat bowl into the sauce. Taste the sauce, and add salt if needed."}
+  - {text: "Add the shredded chicken to the sauce. Mix until all of the chicken is coated. Serve with white rice."}
+notes: |
+  No steamer rack? Put something heat-safe upside down in the pan, under the flat bowl. The bowl must sit above the water and must not touch the pan.
+
+  To check the temperature, put a meat thermometer into the thickest part of a thigh. Do not let it touch the bone.
+
+  Gochugaru is Korean red pepper flakes. Regular red pepper flakes also work.
+
+  Adapted from a recipe shared on Instagram.
