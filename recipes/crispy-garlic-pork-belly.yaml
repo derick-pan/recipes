@@ -3,6 +3,8 @@ servings: 2 to 3
 time: about 15 min
 tags: [pork, Vietnamese, main dish, quick]
 source: {name: "Feed the Pudge (Ken)", url: "https://feedthepudge.com/stir-fried-garlic-pork-belly/"}
+photos:
+  - {file: pork-belly-done.png, caption: "Crispy garlic pork belly on rice with cucumber, chili sauce, and cilantro. Photo: Ken, Feed the Pudge."}
 ingredients:
   pork: 2 lb skin-on pork belly
   garlic: 15 whole garlic cloves
@@ -29,17 +31,17 @@ steps:
   - {id: bowl, do: "Put the rice in a bowl. Add the vegetables.", with: [rice, cucumber]}
   - {do: "Put the pork on the rice. Spoon the sauce over the pork, or serve the sauce on the side for dipping. Put cilantro on top.", with: [fried, sauce, bowl, cilantro]}
 walkthrough:
-  - {text: "Cut 2 lb of skin-on pork belly into thin, bite-size pieces, about 1/2 inch thick. Pieces of the same size cook evenly."}
+  - {photo: pork-belly-1-sliced.png, text: "Cut 2 lb of skin-on pork belly into thin, bite-size pieces, about 1/2 inch thick. Pieces of the same size cook evenly."}
   - {text: "Put the pork in a mixing bowl. Add 15 whole garlic cloves, 1 Tbsp of fish sauce, 1/2 Tbsp of chicken bouillon, 1/2 tsp of white pepper, and 1 Tbsp of cornstarch."}
-  - {text: "Mix until every piece of pork is coated."}
+  - {photo: pork-belly-2-coated.png, text: "Mix until every piece of pork is coated."}
   - {text: "Heat the frying oil in a pan. Carefully add the pork. Do not move it for 1 min, so that it browns."}
-  - {text: "Fry for 4 to 5 more min, until the pork is golden and cooked through. Drain it on a rack or on paper towels."}
+  - {photo: pork-belly-3-frying.png, text: "Fry for 4 to 5 more min, until the pork is golden and cooked through. Drain it on a rack or on paper towels."}
   - {text: "Make the dipping sauce. Mince 1 Tbsp of garlic fine. Slice 2 Thai chilis thin."}
-  - {text: "In a bowl, put 2 Tbsp of soy sauce, 1 Tbsp of water, 1 Tbsp of vinegar, and 1/2 Tbsp of sugar. Add the garlic and chilis. Stir until the sugar dissolves."}
+  - {photo: pork-belly-4-sauce.png, text: "In a bowl, put 2 Tbsp of soy sauce, 1 Tbsp of water, 1 Tbsp of vinegar, and 1/2 Tbsp of sugar. Add the garlic and chilis. Stir until the sugar dissolves."}
   - {text: "Taste the sauce. Add more sugar for sweetness or more chili for heat."}
   - {text: "Put steamed white rice in a bowl. Add sliced cucumber or other vegetables."}
-  - {text: "Put the pork on top. Spoon the sauce over the pork, or serve the sauce on the side for dipping. Put cilantro on top."}
+  - {photo: pork-belly-done.png, text: "Put the pork on top. Spoon the sauce over the pork, or serve the sauce on the side for dipping. Put cilantro on top."}
 notes: |
   Fish sauce and Thai chilis are sold at Asian grocery stores.
 
-  The original recipe by Ken at Feed the Pudge has photos of each step. The link is below.
+  Photos by Ken at Feed the Pudge, used with his permission.
