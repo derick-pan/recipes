@@ -1,6 +1,8 @@
 title: Steamed Chicken with Ginger Scallion Oil
 time: about 40 min
 tags: [chicken, steamed, main dish]
+photos:
+  - {file: steamed-chicken-done.jpg, caption: "Shredded chicken on white rice, with more ginger scallion sauce spooned on top."}
 before:
   - "Set up a steamer. Put a steamer rack and 4 cups of water in a large pan. Put a large, flat bowl on the rack. Put a small bowl upside down in the center of the flat bowl. Bring the water to a boil."
 ingredients:
@@ -30,16 +32,16 @@ steps:
   - {do: Serve with the rice., with: [combined, rice]}
 walkthrough:
   - {text: "Put a steamer rack and 4 cups of water in a large pan. Put a large, flat bowl on the rack. Put a small bowl upside down in the center of the flat bowl."}
-  - {text: "Bring the water to a boil. Put 5 bone-in chicken thighs in the flat bowl, around the small bowl. Put 6 slices of ginger and 3 green onions (cut into 2 to 3 inch pieces) on top."}
+  - {photo: steamed-chicken-1-steaming.jpg, text: "Bring the water to a boil. Put 5 bone-in chicken thighs in the flat bowl, around the small bowl. Put 6 slices of ginger and 3 green onions (cut into 2 to 3 inch pieces) on top."}
   - {text: "Cover the pan. Steam on medium-high heat for 25 min, or until the inside of the chicken is 165°F."}
   - {text: "While the chicken steams, make the ginger scallion oil. Mince 3 Tbsp of ginger. Chop 4 Tbsp of green onion."}
   - {text: "Put 3 Tbsp of neutral oil in a small pot. Heat it on low. Add the minced ginger. Stir and cook for about 2 min."}
   - {text: "Add the chopped green onion. Cook for 2 more min, until fragrant. Do not let it burn."}
   - {text: "Add a pinch of salt and red pepper flakes (or gochugaru) to taste. Stir. Set the burner to OFF."}
-  - {text: "Pour the oil into a mixing bowl. Add 2 Tbsp of soy sauce and 2 Tbsp of oyster sauce. Add 1/2 Tbsp of chicken bouillon, 1/2 tsp of sugar, and a drizzle of sesame oil. Mix well."}
-  - {text: "When the chicken is cooked, remove it from the pan. Shred the meat and remove the bones. Discard the steamed ginger and green onion."}
+  - {photo: steamed-chicken-2-sauce.jpg, text: "Pour the oil into a mixing bowl. Add 2 Tbsp of soy sauce and 2 Tbsp of oyster sauce. Add 1/2 Tbsp of chicken bouillon, 1/2 tsp of sugar, and a drizzle of sesame oil. Mix well."}
+  - {photo: steamed-chicken-3-shredding.jpg, text: "When the chicken is cooked, remove it from the pan. Shred the meat and remove the bones. Discard the steamed ginger and green onion."}
   - {text: "Pour the broth from the flat bowl into the sauce. Taste the sauce, and add salt if needed."}
-  - {text: "Add the shredded chicken to the sauce. Mix until all of the chicken is coated. Serve with white rice."}
+  - {photo: steamed-chicken-done.jpg, text: "Add the shredded chicken to the sauce. Mix until all of the chicken is coated. Serve with white rice."}
 notes: |
   No steamer rack? Put something heat-safe upside down in the pan, under the flat bowl. The bowl must sit above the water and must not touch the pan.
 
@@ -47,4 +49,4 @@ notes: |
 
   Gochugaru is Korean red pepper flakes. Regular red pepper flakes also work.
 
-  Adapted from a recipe shared on Instagram.
+  Adapted from a recipe shared on Instagram. Photos are from the creator's reel, used with permission.
