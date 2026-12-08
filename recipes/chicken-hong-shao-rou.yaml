@@ -1,0 +1,49 @@
+title: Chicken Hong Shao Rou (红烧肉)
+servings: 4
+time: about 40 min (10 min prep, 30 min cook)
+tags: [chicken, Chinese, main dish, braised, high protein]
+source: {name: "ricesprinkles", url: "https://ricesprinkles.com/recipe/chicken-hong-shao-rou/"}
+ingredients:
+  chicken: 1.5 lb boneless, skinless chicken thighs
+  oil1: "a small amount of the oil (from 1.5 Tbsp neutral oil)"
+  oil2: the remaining oil
+  sugar: 1.5 Tbsp sugar
+  ginger: 2 slices ginger
+  scallions: 2 scallions
+  garlic: 3 cloves garlic
+  anise: 1 star anise pod
+  chili: 1 Sichuan dried chili
+  bay: 2 bay leaves
+  wine: 1 Tbsp Shaoxing wine
+  soy: 2 Tbsp soy sauce
+  darksoy: 1 Tbsp dark soy sauce
+  oyster: 1/2 Tbsp oyster sauce
+  eggs: "1 can quail eggs, drained and rinsed"
+  water: 2 cups water
+  garnish: "chopped scallions, for garnish"
+  rice: steamed rice, to serve
+steps:
+  - {id: seared, do: "Heat the oil in a pan over medium-high heat. Put the chicken in the pan in one layer. Sear until golden on both sides. If the pan is too full, sear in 2 batches.", with: [chicken, oil1]}
+  - {id: cubed, do: Let rest on a cutting board for 2 min. Cut into 1-inch cubes., with: [seared]}
+  - {id: caramel, do: "Put in a clean large pot over medium-low heat. Stir continuously until the sugar melts and becomes amber. If the sugar becomes too dark, remove the pot from the heat immediately.", with: [oil2, sugar]}
+  - {id: fragrant, do: Add to the pot. Sauté for a short time until fragrant., with: [caramel, cubed, ginger, scallions, garlic, anise, chili, bay]}
+  - {id: braised, do: "Add to the pot. Increase the heat to medium. Simmer until most of the liquid is gone. Stir occasionally.", with: [fragrant, wine, soy, darksoy, oyster, eggs, water]}
+  - {id: coated, do: Remove and discard the aromatics and spices. Stir gently until the sauce coats everything., with: [braised]}
+  - {do: Put the scallions on top. Serve with the rice., with: [coated, garnish, rice]}
+walkthrough:
+  - {text: "Heat a small amount of the 1.5 Tbsp of neutral oil in a pan over medium-high heat. Keep the rest of the oil for step 4."}
+  - {text: "Put 1.5 lb of boneless, skinless chicken thighs in the pan in one layer. Sear until golden on both sides. If the pan is too full, sear the chicken in 2 batches. A full pan steams the chicken and it does not brown."}
+  - {text: "Let the chicken rest on a cutting board for 2 min. Cut it into 1-inch cubes. The cubes look like the pork belly cubes in the traditional dish."}
+  - {text: "In a clean large pot, put the remaining oil and 1.5 Tbsp of sugar. Set the heat to medium-low."}
+  - {text: "Stir continuously until the sugar melts and becomes amber. If the sugar becomes too dark, remove the pot from the heat immediately. Burnt sugar tastes bitter."}
+  - {text: "Add the chicken, 2 slices of ginger, 2 scallions, 3 cloves of garlic, 1 star anise pod, 1 Sichuan dried chili, and 2 bay leaves. Sauté for a short time until fragrant."}
+  - {text: "Add 1 Tbsp of Shaoxing wine, 2 Tbsp of soy sauce, 1 Tbsp of dark soy sauce, 1/2 Tbsp of oyster sauce, 1 can of quail eggs (drained and rinsed), and 2 cups of water."}
+  - {text: "Increase the heat to medium. Simmer until most of the liquid is gone. Stir occasionally."}
+  - {text: "Remove and discard the ginger, scallions, garlic, star anise, chili, and bay leaves. Stir gently until the sauce coats the chicken and eggs."}
+  - {text: "Put chopped scallions on top. Serve with steamed rice."}
+notes: |
+  Hong shao rou (红烧肉) is "red-braised pork belly," a classic Chinese dish. This version uses chicken thighs. It has less fat than pork belly. The caramelized sugar and dark soy sauce give the sauce its red-brown color and shine.
+
+  Shaoxing wine is a Chinese rice wine for cooking. Dark soy sauce is thicker and less salty than regular soy sauce. It adds color. Canned quail eggs, Sichuan dried chilis, and star anise are sold at Asian grocery stores.
+
+  Nutrition (from the source, per serving): 345 calories, 39 g protein, 17 g fat, 9 g carbohydrates. Dairy-free. The source says gluten-free, but regular soy sauce and Shaoxing wine contain wheat. Use gluten-free versions if necessary.
